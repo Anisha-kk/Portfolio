@@ -12,7 +12,7 @@ Hi. I am Anisha. I am a Computer Science and Engineering postgraduate with aroun
 **Concepts** - Data Structures and Algorithms, Data Science, Machine Learning, Deep Learning, AI
 
 ## Projects
-1. Backend Projects: https://github.com/Anisha-kk/Projects
+1. Python Projects: https://github.com/Anisha-kk/Projects
 2. Data Science Projects: https://github.com/Anisha-kk/Data-Portfolio
 
 ## Interests
