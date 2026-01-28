@@ -1,5 +1,5 @@
 # Portfolio
-Hi. I am Anisha. I am a Computer Science and Engineering postgraduate with around 5 years of academic and 8 months of IT experience. I love coding. I also love to learn and gain knowledge.. Here is a short bio about myself:
+Hi. I am Anisha. I am a Computer Science and Engineering postgraduate with around 5 years of academic and 8 months of IT experience. I love coding. I also love to learn and gain knowledge. Here is a short bio about myself:
 ## Skills
 **Programming Languages** - Python, C, SQL
 
@@ -18,6 +18,6 @@ Hi. I am Anisha. I am a Computer Science and Engineering postgraduate with aroun
 ## Interests
 1. Reading Fiction
 2. Listening to music
-3. Watching movies, web series, videos, anime
+3. Watching movies, web series, videos
 4. Playing badminton, chess
 
