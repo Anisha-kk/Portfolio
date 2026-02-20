@@ -3,6 +3,8 @@ Hi. I am Anisha. I am a Computer Science and Engineering postgraduate with aroun
 ## Skills
 **Programming Languages** - Python, C, SQL
 
+**Python Libraries** - Numpy, Pandas, Matplotlib, scikit-learn, tensorflow
+
 **Framework** - FastAPI
 
 **Tools** - Git, Postman
